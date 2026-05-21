@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Alunos</title>
+
+    <link rel="stylesheet" href="/public/stylesheets/style.css">
+</head>
+<body>
+
+    <nav>
+        <h1>Sistema de Cadastro de Alunos</h1>
+    </nav>
+
+    <div class="container">
+
+        <div class="form-box">
+
+            <h2>Cadastrar Aluno</h2>
+
+            <form action="/cadastrar" method="POST">
+
+                <div class="input-group">
+                    <label>Matrícula</label>
+                    <input type="text" name="matricula" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Nome</label>
+                    <input type="text" name="nome" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Curso</label>
+                    <input type="text" name="curso" required>
+                </div>
+
+                <div class="input-group">
+                    <label>CPF</label>
+                    <input type="text" name="cpf" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Sexo</label>
+                    <input type="text" name="sexo" required>
+                </div>
+
+                <button type="submit">
+                    Cadastrar
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
